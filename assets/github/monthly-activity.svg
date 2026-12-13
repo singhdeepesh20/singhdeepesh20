@@ -59,9 +59,9 @@
 <text x="1279.0" y="307" class="mono" font-size="9" fill="#A0A0A0" font-weight="400" text-anchor="middle" >20 active days</text>
 <text x="1279.0" y="325" class="mono" font-size="9" fill="#A0A0A0" font-weight="400" text-anchor="middle" >avg 19.6 · max 305</text>
 <rect x="1348" y="245.0" width="98" height="3.0" rx="4" fill="#A0A0A0"/>
-<text x="1397.0" y="236" class="mono" font-size="11" fill="#737373" font-weight="400" text-anchor="middle" >0</text>
+<text x="1397.0" y="236" class="mono" font-size="11" fill="#737373" font-weight="400" text-anchor="middle" >1</text>
 <text x="1397.0" y="275" class="mono" font-size="11" fill="#737373" font-weight="400" text-anchor="middle" >Dec 26</text>
-<text x="1397.0" y="307" class="mono" font-size="9" fill="#A0A0A0" font-weight="400" text-anchor="middle" >0 active days</text>
-<text x="1397.0" y="325" class="mono" font-size="9" fill="#A0A0A0" font-weight="400" text-anchor="middle" >avg 0.0 · max 0</text>
+<text x="1397.0" y="307" class="mono" font-size="9" fill="#A0A0A0" font-weight="400" text-anchor="middle" >1 active days</text>
+<text x="1397.0" y="325" class="mono" font-size="9" fill="#A0A0A0" font-weight="400" text-anchor="middle" >avg 1.0 · max 1</text>
 <text x="1410" y="52" class="mono" font-size="9" fill="#A0A0A0" font-weight="400" text-anchor="end" >TOTAL · ACTIVE DAYS · AVG/DAY · PEAK</text>
 </svg>

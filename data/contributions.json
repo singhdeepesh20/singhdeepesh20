@@ -2,10 +2,6 @@
   "username": "singhdeepesh20",
   "days": [
     {
-      "date": "2025-12-12",
-      "contributionCount": 0
-    },
-    {
       "date": "2025-12-13",
       "contributionCount": 0
     },
@@ -1464,6 +1460,10 @@
     {
       "date": "2026-12-12",
       "contributionCount": 0
+    },
+    {
+      "date": "2026-12-13",
+      "contributionCount": 1
     }
   ],
   "repositories": [
@@ -1474,6 +1474,15 @@
       "stargazerCount": 2,
       "primaryLanguage": {
         "name": "Python"
+      }
+    },
+    {
+      "name": "STUDORA",
+      "url": "https://github.com/singhdeepesh20/STUDORA",
+      "description": null,
+      "stargazerCount": 0,
+      "primaryLanguage": {
+        "name": "TypeScript"
       }
     },
     {

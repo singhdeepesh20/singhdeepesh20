@@ -2,10 +2,6 @@
   "username": "singhdeepesh20",
   "days": [
     {
-      "date": "2025-12-28",
-      "contributionCount": 0
-    },
-    {
       "date": "2025-12-29",
       "contributionCount": 0
     },
@@ -1464,6 +1460,10 @@
     {
       "date": "2026-12-28",
       "contributionCount": 0
+    },
+    {
+      "date": "2026-12-29",
+      "contributionCount": 2
     }
   ],
   "repositories": [
@@ -1508,7 +1508,9 @@
       "url": "https://github.com/singhdeepesh20/Nirmaya-AI-Version-2",
       "description": "An AI-powered healthcare technology platform engineered for secure information retrieval, scalable architecture, and cloud-ready innovation.",
       "stargazerCount": 0,
-      "primaryLanguage": null
+      "primaryLanguage": {
+        "name": "TypeScript"
+      }
     },
     {
       "name": "credit-card-fraud-mlops",
